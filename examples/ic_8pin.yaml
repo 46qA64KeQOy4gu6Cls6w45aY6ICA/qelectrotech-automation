@@ -1,0 +1,28 @@
+# 8-pin DIP IC with auto-layout.
+# No width/height/hotspot needed — they are computed from the terminal list.
+
+name: "IC 8-pin DIP (generic)"
+lang: en
+version: "0.90"
+link_type: simple
+element_informations:
+  - label
+  - comment
+
+layout:
+  terminals:
+    w:
+      - IN+
+      - IN-
+      - VS+
+      - VS-
+    e:
+      - OUT
+      - NC
+      - CLK
+      - CS
+  config:
+    font_size: 7
+    margin: 10
+  terminal_type: Generic
+  include_labels: true

@@ -1,0 +1,32 @@
+<definition hotspot_y="20" link_type="simple" height="40" hotspot_x="40" version="0.90" width="80" type="element">
+    <uuid uuid="{16847cef-8a89-4cd8-bb29-76dcd1e0e198}" />
+    <names>
+        <name lang="en">Connector 6-pin</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="label" show="1" />
+        <elementInformation name="comment" show="1" />
+    </elementInformations>
+    <informations />
+    <description>
+        <rect ry="0" height="30" x="-40" y="-15" width="80" rx="0" antialias="false" style="line-style:normal;line-weight:normal;filling:white;color:black" />
+        <line x1="-28.275" y1="-15" x2="-28.275" y2="-20" end1="none" length1="1.5" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="-32.46" y="4.36" color="#000000" text="VCC" rotation="90" font="Sans Serif,7,-1,5,50,0,0,0,0,0" />
+        <terminal x="-28.275" y="-20" orientation="n" name="VCC" type="Generic" />
+        <line x1="-16.965" y1="-15" x2="-16.965" y2="-20" end1="none" length1="1.5" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="-21.15" y="4.36" color="#000000" text="GND" rotation="90" font="Sans Serif,7,-1,5,50,0,0,0,0,0" />
+        <terminal x="-16.965" y="-20" orientation="n" name="GND" type="Generic" />
+        <line x1="-5.655" y1="-15" x2="-5.655" y2="-20" end1="none" length1="1.5" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="-9.84" y="4.36" color="#000000" text="SDA" rotation="90" font="Sans Serif,7,-1,5,50,0,0,0,0,0" />
+        <terminal x="-5.655" y="-20" orientation="n" name="SDA" type="Generic" />
+        <line x1="5.655" y1="-15" x2="5.655" y2="-20" end1="none" length1="1.5" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="1.47" y="4.36" color="#000000" text="SCL" rotation="90" font="Sans Serif,7,-1,5,50,0,0,0,0,0" />
+        <terminal x="5.655" y="-20" orientation="n" name="SCL" type="Generic" />
+        <line x1="16.965" y1="-15" x2="16.965" y2="-20" end1="none" length1="1.5" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="12.78" y="4.36" color="#000000" text="INT" rotation="90" font="Sans Serif,7,-1,5,50,0,0,0,0,0" />
+        <terminal x="16.965" y="-20" orientation="n" name="INT" type="Generic" />
+        <line x1="28.275" y1="-15" x2="28.275" y2="-20" end1="none" length1="1.5" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text x="24.09" y="4.36" color="#000000" text="RST" rotation="90" font="Sans Serif,7,-1,5,50,0,0,0,0,0" />
+        <terminal x="28.275" y="-20" orientation="n" name="RST" type="Generic" />
+    </description>
+</definition>

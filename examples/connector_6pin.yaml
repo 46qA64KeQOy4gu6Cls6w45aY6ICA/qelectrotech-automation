@@ -1,0 +1,25 @@
+# 6-pin connector: all terminals on the south side, auto-spaced.
+# Tests N/S layout with longer label names.
+
+name: "Connector 6-pin"
+lang: en
+version: "0.90"
+link_type: simple
+element_informations:
+  - label
+  - comment
+
+layout:
+  terminals:
+    n:
+      - VCC
+      - GND
+      - SDA
+      - SCL
+      - INT
+      - RST
+  config:
+    font_size: 7
+    margin: 10
+  terminal_type: Generic
+  include_labels: true
